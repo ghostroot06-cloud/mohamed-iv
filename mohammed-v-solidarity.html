@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="UTF-8"><title>مؤسسة محمد الخامس للتضامن</title>
+<meta name="claude:search" content="عرض تقديمي تفاعلي بحركات ثلاثية الأبعاد حول درس مؤسسة محمد الخامس للتضامن في التربية على المواطنة. يتصفحه القارئ شريحة بشريحة، بتصميم أخضر وذهبي مستوحى من الزليج المغربي.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/reem-kufi@5/arabic-700.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tajawal@5/arabic-400.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tajawal@5/arabic-700.css"><style>
+:root{--green:#0E4A3B;--deep:#093328;--gold:#D9A441;--cream:#F6EFDD;--stage-bg:#062a21;--slide-bg:#0E4A3B}
+*{margin:0;padding:0;box-sizing:border-box}
+/* ===========================================
+   FIXED 16:9 STAGE: MANDATORY BASE STYLES
+   Include this ENTIRE file in every presentation.
+   Slides are authored at 1920×1080 and scaled as a whole.
+   =========================================== */
+
+/* 1. Lock the browser viewport */
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: var(--stage-bg, #000);
+}
+
+/* 2. Full-window deck viewport */
+.deck-viewport {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    background: var(--stage-bg, #000);
+}
+
+/* 3. Fixed 16:9 design canvas.
+   JavaScript sets transform: translate(...) scale(...). */
+.deck-stage {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    transform-origin: 0 0;
+    background: var(--slide-bg, #fff);
+}
+
+/* 4. Slides stack inside the fixed stage.
+   Content must be laid out at 1920×1080, not reflowed per device. */
+.slide {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    background: var(--slide-bg, #fff);
+}
+
+.slide.active,
+.slide.visible {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+/* 5. Keep media inside authored slide bounds */
+img,
+video,
+canvas,
+svg {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* 6. Presentation chrome stays outside the slide design system */
+.deck-controls {
+    position: fixed;
+    left: 50%;
+    bottom: 22px;
+    transform: translateX(-50%);
+    z-index: 1000;
+}
+
+/* 7. Print one fixed-size slide per page */
+@media print {
+    html,
+    body {
+        width: 1920px;
+        height: auto;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .deck-viewport {
+        position: static;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .deck-stage {
+        position: static;
+        width: auto;
+        height: auto;
+        transform: none !important;
+        background: none;
+    }
+
+    .slide {
+        position: relative;
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        width: 1920px;
+        height: 1080px;
+        break-after: page;
+        page-break-after: always;
+    }
+
+    .slide:last-child {
+        break-after: auto;
+        page-break-after: auto;
+    }
+
+    .deck-controls {
+        display: none !important;
+    }
+}
+
+/* 8. Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.2s !important;
+    }
+}
+
+.slide{color:var(--cream);font-family:'Tajawal',sans-serif;perspective:1800px;background:radial-gradient(circle at 75% 30%,#13604c,var(--green) 45%,var(--deep))}
+.slide.active{animation:turn .9s cubic-bezier(.2,.8,.2,1)}
+.back .slide.active{animation-name:turnback}
+@keyframes turn{from{opacity:0;transform:translateZ(-500px) rotateY(-38deg)}}
+@keyframes turnback{from{opacity:0;transform:translateZ(-500px) rotateY(38deg)}}
+.tilt{position:absolute;inset:0;direction:rtl;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.tilt:before{content:"";position:absolute;inset:36px;border:3px solid rgba(217,164,65,.45);transform:translateZ(-40px)}
+h1,h2,h3,.cube,.num3d,.year{font-family:'Reem Kufi',sans-serif;font-weight:700}
+header{position:absolute;right:130px;top:90px;width:1660px}
+.k{font-size:38px;color:var(--gold);font-weight:700}
+h2{font-size:84px;line-height:1.5}
+.title .scene{left:60px;top:200px}
+.kt{position:absolute;right:130px;top:110px}
+h1{position:absolute;right:130px;top:220px;width:1020px;font-size:118px;line-height:1.5;text-shadow:0 4px 0 #b9ad8d,0 8px 0 #06251d,0 18px 30px rgba(0,0,0,.45)}
+.motto{position:absolute;right:130px;top:810px;font-size:62px;font-weight:700;color:var(--gold)}
+.level{position:absolute;right:130px;top:950px;font-size:36px}
+.scene{position:absolute;width:680px;height:680px;perspective:1300px}
+.spin{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:spin 11s ease-in-out infinite alternate}
+.spin svg{position:absolute;inset:0;width:100%;height:100%}
+@keyframes spin{from{transform:rotateX(18deg) rotateY(-42deg) rotateZ(0)}to{transform:rotateX(-14deg) rotateY(42deg) rotateZ(45deg)}}
+.side{left:40px;top:40px;width:420px;height:420px;opacity:.9}
+.lead{position:absolute;right:130px;top:350px;width:1180px;font-size:66px;line-height:1.7}
+.wide{width:1660px}
+.question{position:absolute;right:130px;left:130px;top:620px;padding:70px;font-size:64px;font-weight:700;line-height:1.7;text-align:center;background:var(--cream);color:var(--green);box-shadow:-18px 18px 0 var(--gold),-30px 40px 60px rgba(0,0,0,.4)}
+.def{top:400px;font-weight:400;font-size:60px}
+.cards{position:absolute;right:130px;left:130px;top:340px;bottom:110px;display:grid;gap:56px;transform-style:preserve-3d}
+.c3{grid-template-columns:repeat(3,1fr)}.c2{grid-template-columns:repeat(2,1fr)}
+.card{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px 40px;background:var(--cream);color:var(--green);box-shadow:-14px 14px 0 var(--gold),-24px 34px 50px rgba(0,0,0,.4)}
+.card b{font-size:96px;color:#a87618;line-height:1.3}
+.card h3{font-size:54px;line-height:1.55}
+.card p{font-size:42px;line-height:1.6}
+.quiz .card{flex-direction:row;gap:36px;text-align:right}
+.flip{animation-play-state:paused}
+.active .flip{animation:flip 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*.18s + .3s)}
+@keyframes flip{from{opacity:0;transform:translateZ(-300px) rotateY(95deg)}}
+.active .in{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.active .d1{animation-delay:.25s}.active .d2{animation-delay:.45s}.active .d3{animation-delay:.65s}.active .d4{animation-delay:.85s}
+@keyframes rise{from{opacity:0;transform:translateY(60px) rotateX(-50deg)}}
+.num3d{position:absolute;left:150px;top:300px;width:340px;height:400px;display:flex;align-items:center;justify-content:center;font-size:300px;color:var(--gold);text-shadow:2px 2px 0 #9c742a,4px 4px 0 #9c742a,6px 6px 0 #8a6625,8px 8px 0 #8a6625,10px 10px 0 #775821,12px 12px 0 #775821,14px 14px 0 #644a1c,26px 30px 40px rgba(0,0,0,.45)}
+.chips{position:absolute;right:130px;top:760px;display:flex;gap:36px;list-style:none;perspective:1200px}
+.chips li{padding:22px 46px;font-size:44px;font-weight:700;border:3px solid var(--gold);background:var(--deep);box-shadow:-10px 10px 0 rgba(217,164,65,.55)}
+.sec{position:absolute;right:130px;top:250px;width:1100px}.sec h2{font-size:92px;line-height:1.65}
+.cubebox{position:absolute;left:220px;top:340px;width:400px;height:400px;perspective:1400px}
+.cube{position:relative;width:400px;height:400px;transform-style:preserve-3d;animation:cube 14s linear infinite}
+.face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:88px;border:5px solid var(--gold);background:#093328;color:var(--cream);backface-visibility:hidden}
+.f1{transform:translateZ(200px);font-size:220px}.f2{transform:rotateY(90deg) translateZ(200px)}.f3{transform:rotateY(180deg) translateZ(200px);font-size:220px}.f4{transform:rotateY(-90deg) translateZ(200px)}.f5{transform:rotateX(90deg) translateZ(200px)}.f6{transform:rotateX(-90deg) translateZ(200px)}
+@keyframes cube{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(-20deg) rotateY(360deg)}}
+.year{position:absolute;left:130px;top:380px;font-size:250px;color:var(--gold);text-shadow:3px 3px 0 #8a6625,6px 6px 0 #8a6625,9px 9px 0 #775821,12px 12px 0 #644a1c,24px 28px 40px rgba(0,0,0,.45)}
+.facts{position:absolute;right:130px;top:340px;width:1050px;list-style:none}
+.facts li{font-size:54px;line-height:1.6;padding:34px 0;border-bottom:2px solid rgba(217,164,65,.5)}
+.quote{position:absolute;right:130px;top:450px;width:1660px;font-size:74px;line-height:1.85;text-align:center}
+.deck-controls{display:flex;gap:14px;align-items:center;font:700 16px 'Tajawal',sans-serif;color:#F6EFDD;direction:ltr;bottom:calc(10px + env(safe-area-inset-bottom));opacity:.75}
+.deck-controls button{font:inherit;color:inherit;background:#062a21;border:1px solid #D9A441;border-radius:8px;min-width:44px;height:36px;cursor:pointer}
+.bar{position:fixed;top:0;right:0;height:4px;background:#D9A441;transition:width .4s;z-index:1000}
+[contenteditable=true]{outline:2px dashed rgba(217,164,65,.6)}
+#sky{position:absolute;left:0;top:0;pointer-events:none}
+.deck-stage{background:radial-gradient(circle at 75% 30%,#146552,#0E4A3B 45%,#072b21)}
+.slide{background:transparent}
+.ic{width:120px;height:120px;flex:none;fill:none;stroke:#a87618;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:18px}
+.ic path,.links path{stroke-dasharray:1;stroke-dashoffset:0}
+.active .ic path,.active .links path{animation:draw 1.8s ease .5s both}
+@keyframes draw{from{stroke-dashoffset:1}}
+.res .card{flex-direction:row;gap:40px;justify-content:flex-start;text-align:right}.res .ic{margin:0}
+.arc{perspective:1500px}.arc .card:nth-child(1){translate:0 0 -20px;rotate:y -13deg}.arc .card:nth-child(3){rotate:y 13deg;translate:0 0 -20px}.arc .card:nth-child(2){translate:0 0 40px}
+.links{position:absolute;left:0;top:0;width:1920px;height:1080px;fill:none;stroke:#D9A441;stroke-width:5}
+.hub{position:absolute;left:730px;top:420px;width:460px;height:460px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font:700 52px/1.6 'Reem Kufi',sans-serif;background:#D9A441;color:#093328;box-shadow:0 0 0 18px rgba(217,164,65,.25),0 30px 60px rgba(0,0,0,.45)}
+.node{position:absolute;width:520px;height:220px;display:flex;flex-direction:column;justify-content:center;text-align:center;background:#F6EFDD;color:#0E4A3B;box-shadow:-12px 12px 0 #D9A441,-20px 30px 45px rgba(0,0,0,.4);padding:0 20px}
+.node h3{font-size:54px;line-height:1.5}.node p{font-size:34px;line-height:1.6}
+.n0{left:1270px;top:340px}.n1{left:130px;top:340px}.n2{left:1270px;top:740px}.n3{left:130px;top:740px}
+.hint{position:absolute;left:130px;top:220px;font-size:34px;color:#D9A441}
+.quiz>.flip{perspective:1600px}
+.qa{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,1.3,.5,1);cursor:pointer}
+.qa.open{transform:rotateX(180deg)}
+.side-q,.side-a{position:absolute;inset:0;display:flex;gap:36px;align-items:center;justify-content:center;padding:30px 50px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:-14px 14px 0 #D9A441}
+.side-q{background:#F6EFDD;color:#0E4A3B}.side-q b{font-size:96px;color:#a87618}.side-q p,.side-a p{font-size:44px;line-height:1.7}
+.side-a{background:#D9A441;color:#072b21;transform:rotateX(180deg);text-align:center;font-weight:700}
+.bye{position:absolute;right:130px;top:260px;width:1000px}.bye h1{position:static;font-size:130px}.bye .motto{position:static;margin-top:60px}
+#menu{position:fixed;inset:0;z-index:2000;background:rgba(6,42,33,.97);display:none;overflow:auto;padding:24px;gap:10px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));align-content:start;direction:rtl}
+#menu.open{display:grid}
+#menu button{font:700 17px/1.6 'Tajawal',sans-serif;color:#F6EFDD;background:#0E4A3B;border:1px solid #D9A441;border-radius:10px;padding:14px;text-align:right;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.active .ic path,.active .links path{animation:none}.qa{transition:none}.spin,.cube{animation:none!important}.tilt{transform:none!important}.slide.active,.active .flip,.active .in{animation:none!important}}
+</style></head><body>
+<div class="deck-viewport" dir="ltr"><main class="deck-stage" id="stage"><canvas id="sky" width="1920" height="1080" aria-hidden="true"></canvas><section class="slide title"><div class="tilt"><div class="scene big" aria-hidden="true"><div class="spin"><svg viewBox="0 0 600 600" style="transform:translateZ(-140px)"><polygon points="590.0,300.0 505.0,384.9 505.1,505.1 384.9,505.0 300.0,590.0 215.1,505.0 94.9,505.1 95.0,384.9 10.0,300.0 95.0,215.1 94.9,94.9 215.1,95.0 300.0,10.0 384.9,95.0 505.1,94.9 505.0,215.1" fill="none" stroke="#D9A441" stroke-width="4"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(-60px)"><polygon points="525.0,300.0 459.0,365.9 459.1,459.1 365.9,459.0 300.0,525.0 234.1,459.0 140.9,459.1 141.0,365.9 75.0,300.0 141.0,234.1 140.9,140.9 234.1,141.0 300.0,75.0 365.9,141.0 459.1,140.9 459.0,234.1" fill="none" stroke="#D9A441" stroke-width="4"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(20px)"><polygon points="460.0,300.0 413.1,346.8 413.1,413.1 346.8,413.1 300.0,460.0 253.2,413.1 186.9,413.1 186.9,346.8 140.0,300.0 186.9,253.2 186.9,186.9 253.2,186.9 300.0,140.0 346.8,186.9 413.1,186.9 413.1,253.2" fill="none" stroke="#D9A441" stroke-width="5"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(100px)"><polygon points="395.0,300.0 367.1,327.8 367.2,367.2 327.8,367.1 300.0,395.0 272.2,367.1 232.8,367.2 232.9,327.8 205.0,300.0 232.9,272.2 232.8,232.8 272.2,232.9 300.0,205.0 327.8,232.9 367.2,232.8 367.1,272.2" fill="none" stroke="#D9A441" stroke-width="6"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(180px)"><polygon points="338.0,300.0 326.9,311.1 326.9,326.9 311.1,326.9 300.0,338.0 288.9,326.9 273.1,326.9 273.1,311.1 262.0,300.0 273.1,288.9 273.1,273.1 288.9,273.1 300.0,262.0 311.1,273.1 326.9,273.1 326.9,288.9" fill="none" stroke="#D9A441" stroke-width="8"/></svg></div></div><p class="k kt in">التربية على المواطنة · الدرس 4</p><h1 class="in d1">مؤسسة<br>محمد الخامس<br>للتضامن</h1><p class="motto in d2">لنتحد ضد الحاجة</p><p class="level">السنة الثالثة إعدادي</p></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">تمهيد</p><h2>ننجز ملفا حول المؤسسة</h2></header><p class="lead wide in d1">تعمل مؤسسة محمد الخامس للتضامن على تقديم الدعم والمساعدة لفائدة المحتاجين.</p><div class="question flip" style="--i:2">فما هي خطوات إنجاز ملف حول هذه المؤسسة؟</div></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">خطة الدرس</p><h2>محاور الدرس</h2></header><div class="cards c3"><div class="card flip" style="--i:0"><b>1</b><h3>الخطوات المنهجية</h3><p>لإعداد ملف حول مؤسسة تضامنية</p></div><div class="card flip" style="--i:1"><b>2</b><h3>المؤسسة نموذجا</h3><p>تعريفها وأهدافها ومواردها ومجالات عملها</p></div><div class="card flip" style="--i:2"><b>3</b><h3>خاتمة</h3><p>حدود عمل المؤسسة ومصطلح الدرس</p></div></div></div></section><section class="slide section"><div class="tilt"><div class="cubebox" aria-hidden="true"><div class="cube"><div class="face f1">1</div><div class="face f2">المنهجية</div><div class="face f3">1</div><div class="face f4">المنهجية</div><div class="face f5">★</div><div class="face f6">★</div></div></div><div class="sec in"><p class="k">المحور الأول</p><h2>الخطوات المنهجية<br>لإعداد ملف حول<br>مؤسسة تضامنية</h2></div></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">الخطوات المنهجية</p><h2>تحديد الموضوع</h2></header><div class="num3d flip" style="--i:0">1</div><p class="lead in d1">نحدد موضوع الملف، ونبرز أهميته، وندقق أهدافه.</p><ul class="chips"><li class="flip" style="--i:2">الأهمية</li><li class="flip" style="--i:3">الأهداف</li><li class="flip" style="--i:4">التساؤلات</li></ul></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">الخطوات المنهجية</p><h2>التخطيط</h2></header><div class="num3d flip" style="--i:0">2</div><p class="lead in d1">نكوّن المجموعة، ونقسم المحاور لإنجاز الملف.</p><ul class="chips"><li class="flip" style="--i:2">تكوين المجموعة</li><li class="flip" style="--i:3">تقسيم المحاور</li></ul></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">الخطوات المنهجية</p><h2>جمع الوثائق والمعطيات</h2></header><div class="num3d flip" style="--i:0">3</div><p class="lead in d1">نبحث عن المعلومات في مصادر متنوعة.</p><ul class="chips"><li class="flip" style="--i:2">كتب</li><li class="flip" style="--i:3">مجلات</li><li class="flip" style="--i:4">أنترنيت</li><li class="flip" style="--i:5">صور</li><li class="flip" style="--i:6">مقالات</li></ul></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">الخطوات المنهجية</p><h2>معالجة الوثائق واستثمارها</h2></header><div class="num3d flip" style="--i:0">4</div><p class="lead in d1">ننظم المعطيات لنستفيد منها في الملف.</p><ul class="chips"><li class="flip" style="--i:2">التصنيف</li><li class="flip" style="--i:3">الترتيب</li><li class="flip" style="--i:4">التحليل</li></ul></div></section><section class="slide section"><div class="tilt"><div class="cubebox" aria-hidden="true"><div class="cube"><div class="face f1">2</div><div class="face f2">المؤسسة</div><div class="face f3">2</div><div class="face f4">المؤسسة</div><div class="face f5">★</div><div class="face f6">★</div></div></div><div class="sec in"><p class="k">المحور الثاني</p><h2>مؤسسة محمد الخامس<br>للتضامن: نموذج في<br>الأعمال الاجتماعية</h2></div></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">التعريف بالمؤسسة</p><h2>تعريفها</h2></header><div class="year flip" style="--i:0">1999</div><ul class="facts"><li class="in d1">مؤسسة ذات منفعة عمومية</li><li class="in d2">أحدثت سنة 1999م</li><li class="in d3">برئاسة الملك محمد السادس</li><li class="in d4">شعارها: «لنتحد ضد الحاجة»</li></ul></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">التعريف بالمؤسسة</p><h2>أهدافها</h2></header><div class="cards c3 tall"><div class="card flip" style="--i:0"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M32 54C8 38 8 14 22 12c6 0 10 4 10 8 0-4 4-8 10-8 14 2 14 26-10 42z"/></svg><h3>محاربة الفقر</h3></div><div class="card flip" style="--i:1"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M8 40l14-14 10 8 10-8 14 14M22 26v-8h20v8M18 50h28"/></svg><h3>إعانة المحتاجين</h3></div><div class="card flip" style="--i:2"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M32 6l22 8v16c0 16-10 24-22 28C20 54 10 46 10 30V14zM22 32l7 7 14-15"/></svg><h3>مساعدة ضحايا الكوارث</h3></div></div></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">التعريف بالمؤسسة</p><h2>مواردها</h2></header><div class="cards c2 res"><div class="card flip" style="--i:0"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M10 26h44v10H10zM14 36v20h36V36M32 26v30M32 26c-14 0-16-16-6-16 5 0 6 8 6 16zm0 0c14 0 16-16 6-16-5 0-6 8-6 16z"/></svg><div><h3>الهبات والتبرعات</h3><p>العينية والنقدية</p></div></div><div class="card flip" style="--i:1"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M10 56V20l22-12 22 12v36M4 56h56M26 56V42h12v14M20 28h6M38 28h6"/></svg><h3>مساهمات الشركات</h3></div><div class="card flip" style="--i:2"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M6 22L32 8l26 14H6zM12 28v20M25 28v20M39 28v20M52 28v20M6 56h52"/></svg><div><h3>فوائد الأرصدة المجمدة</h3><p>لدى الأبناك</p></div></div><div class="card flip" style="--i:3"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M32 6a18 18 0 1 0 .1 0zM22 40l-6 18 16-8 16 8-6-18M32 16v16M24 24h16"/></svg><h3>بيع الشارات</h3></div></div></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">مجالات عملها</p><h2>ثلاثة مجالات</h2></header><div class="cards c3 arc"><div class="card flip" style="--i:0"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M32 54C8 38 8 14 22 12c6 0 10 4 10 8 0-4 4-8 10-8 14 2 14 26-10 42z"/></svg><h3>المجال الإنساني</h3></div><div class="card flip" style="--i:1"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M22 14a9 9 0 1 0 .1 0zM44 18a7 7 0 1 0 .1 0zM6 54c0-28 32-28 32 0M38 36c10-6 20 2 20 16"/></svg><h3>المجال الاجتماعي</h3></div><div class="card flip" style="--i:2"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M10 54C8 22 30 8 56 8c0 28-14 46-42 42M10 58l30-32"/></svg><h3>المجال التنموي</h3></div></div></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">مجالات عملها</p><h2>المجال الإنساني</h2></header><div class="cards c2 tall"><div class="card flip" style="--i:0"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M42 8a24 24 0 1 0 14 38A28 28 0 0 1 42 8z"/></svg><h3>عمليات الإفطار في رمضان</h3></div><div class="card flip" style="--i:1"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M32 6l22 8v16c0 16-10 24-22 28C20 54 10 46 10 30V14zM22 32l7 7 14-15"/></svg><h3>مساعدة ضحايا الكوارث الطبيعية</h3></div></div></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">مجالات عملها</p><h2>المجال الاجتماعي</h2></header><div class="cards c3 tall"><div class="card flip" style="--i:0"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M10 56V20l22-12 22 12v36M4 56h56M26 56V42h12v14M20 28h6M38 28h6"/></svg><h3>بناء المراكز الاجتماعية ودور الطلبة</h3></div><div class="card flip" style="--i:1"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M22 14a9 9 0 1 0 .1 0zM44 18a7 7 0 1 0 .1 0zM6 54c0-28 32-28 32 0M38 36c10-6 20 2 20 16"/></svg><h3>دعم الجمعيات</h3></div><div class="card flip" style="--i:2"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M8 40l14-14 10 8 10-8 14 14M22 26v-8h20v8M18 50h28"/></svg><h3>إعادة إدماج الأشخاص في وضعية إعاقة</h3></div></div></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">مجالات عملها</p><h2>المجال التنموي</h2></header><div class="cards c3 tall"><div class="card flip" style="--i:0"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M32 16C24 8 12 10 6 12v40c8-3 18-3 26 4 8-7 18-7 26-4V12c-6-2-18-4-26 4v40"/></svg><h3>محو الأمية</h3></div><div class="card flip" style="--i:1"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M10 54C8 22 30 8 56 8c0 28-14 46-42 42M10 58l30-32"/></svg><h3>التحسيس بحماية البيئة</h3></div><div class="card flip" style="--i:2"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M22 6L10 58M42 6l12 52M32 10v8M32 28v8M32 46v8"/></svg><h3>توفير البنية التحتية الأساسية</h3></div></div></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">تركيب</p><h2>الدرس في صورة واحدة</h2></header><svg class="links" viewBox="0 0 1920 1080" aria-hidden="true"><path pathLength="1" d="M960 650 L1500 440"/><path pathLength="1" d="M960 650 L420 440"/><path pathLength="1" d="M960 650 L1500 840"/><path pathLength="1" d="M960 650 L420 840"/></svg><div class="hub flip" style="--i:0">مؤسسة<br>محمد الخامس<br>للتضامن</div><div class="node flip n0" style="--i:2"><h3>التعريف</h3><p>منفعة عمومية، 1999</p></div><div class="node flip n1" style="--i:3"><h3>الأهداف</h3><p>محاربة الفقر وإعانة المحتاجين</p></div><div class="node flip n2" style="--i:4"><h3>الموارد</h3><p>تبرعات ومساهمات وشارات</p></div><div class="node flip n3" style="--i:5"><h3>المجالات</h3><p>إنساني، اجتماعي، تنموي</p></div></div></section><section class="slide "><div class="tilt"><div class="scene side" aria-hidden="true"><div class="spin"><svg viewBox="0 0 600 600" style="transform:translateZ(-140px)"><polygon points="590.0,300.0 505.0,384.9 505.1,505.1 384.9,505.0 300.0,590.0 215.1,505.0 94.9,505.1 95.0,384.9 10.0,300.0 95.0,215.1 94.9,94.9 215.1,95.0 300.0,10.0 384.9,95.0 505.1,94.9 505.0,215.1" fill="none" stroke="#D9A441" stroke-width="4"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(-60px)"><polygon points="525.0,300.0 459.0,365.9 459.1,459.1 365.9,459.0 300.0,525.0 234.1,459.0 140.9,459.1 141.0,365.9 75.0,300.0 141.0,234.1 140.9,140.9 234.1,141.0 300.0,75.0 365.9,141.0 459.1,140.9 459.0,234.1" fill="none" stroke="#D9A441" stroke-width="4"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(20px)"><polygon points="460.0,300.0 413.1,346.8 413.1,413.1 346.8,413.1 300.0,460.0 253.2,413.1 186.9,413.1 186.9,346.8 140.0,300.0 186.9,253.2 186.9,186.9 253.2,186.9 300.0,140.0 346.8,186.9 413.1,186.9 413.1,253.2" fill="none" stroke="#D9A441" stroke-width="5"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(100px)"><polygon points="395.0,300.0 367.1,327.8 367.2,367.2 327.8,367.1 300.0,395.0 272.2,367.1 232.8,367.2 232.9,327.8 205.0,300.0 232.9,272.2 232.8,232.8 272.2,232.9 300.0,205.0 327.8,232.9 367.2,232.8 367.1,272.2" fill="none" stroke="#D9A441" stroke-width="6"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(180px)"><polygon points="338.0,300.0 326.9,311.1 326.9,326.9 311.1,326.9 300.0,338.0 288.9,326.9 273.1,326.9 273.1,311.1 262.0,300.0 273.1,288.9 273.1,273.1 288.9,273.1 300.0,262.0 311.1,273.1 326.9,273.1 326.9,288.9" fill="none" stroke="#D9A441" stroke-width="8"/></svg></div></div><header class="in"><p class="k">خاتمة</p><h2>حصيلة الدرس</h2></header><p class="quote in d1">رغم المجهودات التي تقوم بها هذه المؤسسة، فإنها تبقى محدودة نظرا لضعف إمكانياتها المادية.</p></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">المصطلحات</p><h2>مؤسسة ذات منفعة عمومية</h2></header><div class="question def flip" style="--i:1">مؤسسة يعترف القانون بدورها في إنجاز أنشطة تعود بالنفع العام على المجتمع، وتخول لها هذه الصفة عدة امتيازات.</div></div></section><section class="slide "><div class="tilt"><header class="in"><p class="k">تقويم</p><h2>اختبر معلوماتك</h2></header><p class="hint">اضغط على البطاقة لكشف الجواب</p><div class="cards c2 quiz"><div class="flip" style="--i:0"><div class="qa" role="button" tabindex="0"><div class="side-q"><b>1</b><p>متى أحدثت المؤسسة؟ وما شعارها؟</p></div><div class="side-a"><p>سنة 1999م<br>«لنتحد ضد الحاجة»</p></div></div></div><div class="flip" style="--i:1"><div class="qa" role="button" tabindex="0"><div class="side-q"><b>2</b><p>اذكر موردين من مواردها.</p></div><div class="side-a"><p>مثلا: الهبات والتبرعات، وبيع الشارات</p></div></div></div><div class="flip" style="--i:2"><div class="qa" role="button" tabindex="0"><div class="side-q"><b>3</b><p>أعط مثالا من كل مجال من مجالات عملها.</p></div><div class="side-a"><p>الإفطار في رمضان، دعم الجمعيات، محو الأمية</p></div></div></div><div class="flip" style="--i:3"><div class="qa" role="button" tabindex="0"><div class="side-q"><b>4</b><p>كيف يمكنك أنت أن تساهم في التضامن؟</p></div><div class="side-a"><p>مثلا: شراء الشارات، التبرع، التطوع</p></div></div></div></div></div></section><section class="slide title"><div class="tilt"><div class="scene big" aria-hidden="true"><div class="spin"><svg viewBox="0 0 600 600" style="transform:translateZ(-140px)"><polygon points="590.0,300.0 505.0,384.9 505.1,505.1 384.9,505.0 300.0,590.0 215.1,505.0 94.9,505.1 95.0,384.9 10.0,300.0 95.0,215.1 94.9,94.9 215.1,95.0 300.0,10.0 384.9,95.0 505.1,94.9 505.0,215.1" fill="none" stroke="#D9A441" stroke-width="4"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(-60px)"><polygon points="525.0,300.0 459.0,365.9 459.1,459.1 365.9,459.0 300.0,525.0 234.1,459.0 140.9,459.1 141.0,365.9 75.0,300.0 141.0,234.1 140.9,140.9 234.1,141.0 300.0,75.0 365.9,141.0 459.1,140.9 459.0,234.1" fill="none" stroke="#D9A441" stroke-width="4"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(20px)"><polygon points="460.0,300.0 413.1,346.8 413.1,413.1 346.8,413.1 300.0,460.0 253.2,413.1 186.9,413.1 186.9,346.8 140.0,300.0 186.9,253.2 186.9,186.9 253.2,186.9 300.0,140.0 346.8,186.9 413.1,186.9 413.1,253.2" fill="none" stroke="#D9A441" stroke-width="5"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(100px)"><polygon points="395.0,300.0 367.1,327.8 367.2,367.2 327.8,367.1 300.0,395.0 272.2,367.1 232.8,367.2 232.9,327.8 205.0,300.0 232.9,272.2 232.8,232.8 272.2,232.9 300.0,205.0 327.8,232.9 367.2,232.8 367.1,272.2" fill="none" stroke="#D9A441" stroke-width="6"/></svg><svg viewBox="0 0 600 600" style="transform:translateZ(180px)"><polygon points="338.0,300.0 326.9,311.1 326.9,326.9 311.1,326.9 300.0,338.0 288.9,326.9 273.1,326.9 273.1,311.1 262.0,300.0 273.1,288.9 273.1,273.1 288.9,273.1 300.0,262.0 311.1,273.1 326.9,273.1 326.9,288.9" fill="none" stroke="#D9A441" stroke-width="8"/></svg></div></div><div class="bye"><h1 class="in">شكرا على<br>انتباهكم</h1><p class="motto in d2">لنتحد ضد الحاجة</p></div></div></section></main></div>
+<div class="bar"></div><div id="menu"></div>
+<nav class="deck-controls" aria-label="التنقل"><button id="n" aria-label="التالي">◀</button><span id="count"></span><button id="p" aria-label="السابق">▶</button><button id="fs" aria-label="ملء الشاشة">⛶</button><button id="ed" aria-label="تعديل النص">✎</button><button id="mn" aria-label="قائمة السلايدات">☰</button></nav>
+<script>
+const stage=document.getElementById('stage'),slides=[...document.querySelectorAll('.slide')],count=document.getElementById('count'),bar=document.querySelector('.bar');let cur=0,editing=false;
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform=`translate(${(innerWidth-1920*k)/2}px,${(innerHeight-1080*k)/2}px) scale(${k})`}
+addEventListener('resize',fit);fit();
+function show(n){n=Math.max(0,Math.min(n,slides.length-1));document.body.classList.toggle('back',n<cur);cur=n;slides.forEach((s,i)=>{s.classList.toggle('active',i===n);s.classList.toggle('visible',i===n)});count.textContent=(n+1)+' / '+slides.length;bar.style.width=(n+1)/slides.length*100+'%';if(typeof onShow==='function'&&typeof stars!=='undefined')onShow(slides[n])}
+const next=()=>show(cur+1),prev=()=>show(cur-1);
+addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.code==='KeyS'){e.preventDefault();if(editing)edit();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['<!DOCTYPE html>'+document.documentElement.outerHTML],{type:'text/html'}));a.download='mohammed-v-solidarity.html';a.click();return}if(e.ctrlKey||e.metaKey||e.altKey)return;const q=e.target.closest&&e.target.closest('.qa');if(q&&(e.key==='Enter'||e.key===' ')){e.preventDefault();q.classList.toggle('open');return}if(e.target.tagName==='BUTTON'&&(e.key==='Enter'||e.key===' '))return;if(e.target.isContentEditable){if(e.key==='Escape')edit();return}
+if(['ArrowLeft','ArrowDown','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();next()}else if(['ArrowRight','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}else if(e.key==='Home')show(0);else if(e.key==='End')show(slides.length-1);else if(e.code==='KeyE')edit();else if(e.code==='KeyM')menu.classList.toggle('open');else if(e.key==='Escape')menu.classList.remove('open');else if(e.code==='KeyF')full()});
+function full(){const r=document.documentElement;(document.fullscreenElement?document.exitFullscreen():r.requestFullscreen&&r.requestFullscreen())?.catch?.(()=>{})}
+function edit(){editing=!editing;document.querySelectorAll('h1,h2,h3,p,li,.question,.quote').forEach(e=>e.contentEditable=editing);document.getElementById('ed').textContent=editing?'✓':'✎';if(!editing)document.activeElement.blur()}
+document.getElementById('n').onclick=next;document.getElementById('p').onclick=prev;document.getElementById('fs').onclick=full;document.getElementById('ed').onclick=edit;
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(!editing&&Math.abs(d)>50)d>0?next():prev()},{passive:true});
+let w=0;addEventListener('wheel',e=>{if(Date.now()-w>700&&Math.abs(e.deltaY)>20){w=Date.now();e.deltaY>0?next():prev()}},{passive:true});
+stage.addEventListener('click',e=>{if(editing)return;const q=e.target.closest('.qa');q?q.classList.toggle('open'):next()});
+const menu=document.getElementById('menu');
+slides.forEach((s,i)=>{const b=document.createElement('button'),h=s.querySelector('h2,h1');b.textContent=(i+1)+'. '+(h?h.innerText.replace(/\s+/g,' '):'');b.onclick=()=>{menu.classList.remove('open');b.blur();show(i)};menu.appendChild(b)});
+document.getElementById('mn').onclick=e=>{e.currentTarget.blur();menu.classList.toggle('open')};
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,ctx=document.getElementById('sky').getContext('2d');let boost=0;
+const stars=Array.from({length:70},()=>({x:(Math.random()-.5)*3200,y:(Math.random()-.5)*2000,z:Math.random()*1500+100,a:Math.random()*6}));
+function sky(){ctx.clearRect(0,0,1920,1080);ctx.strokeStyle='#D9A441';ctx.lineWidth=2;for(const t of stars){t.z-=1.1+boost;if(t.z<100)t.z+=1500;t.a+=.004;const k=600/t.z,x=960+t.x*k,y=540+t.y*k,R=Math.min(14*k,48);ctx.globalAlpha=Math.min(.34,(1600-t.z)/2600);ctx.beginPath();for(let i=0;i<16;i++){const r=i%2?R*.765:R,g=t.a+i*Math.PI/8;ctx[i?'lineTo':'moveTo'](x+r*Math.cos(g),y+r*Math.sin(g))}ctx.closePath();ctx.stroke()}boost*=.94;if(!still)requestAnimationFrame(sky)}
+function onShow(s){boost=22;const y=s.querySelector('.year');if(y&&!still){const t0=performance.now();(function c(t){const p=Math.max(0,Math.min(1,(t-t0)/1400));y.textContent=Math.round(1900+99*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(c)})(t0)}s.querySelectorAll('.qa').forEach(q=>q.classList.remove('open'))}
+sky();
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)addEventListener('mousemove',e=>{const r=document.documentElement.style;r.setProperty('--ry',((e.clientX/innerWidth-.5)*5).toFixed(2)+'deg');r.setProperty('--rx',((.5-e.clientY/innerHeight)*4).toFixed(2)+'deg')});
+show(0);
+</script></body></html>
